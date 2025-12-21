@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html style="background: #15181e">
+<head>
+  <meta charset="utf-8" />
+  <title>StackBlitz</title>
+
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Code">
+  <link rel="apple-touch-icon" href="/code-192.png" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+
+  <meta id="vscode-workbench-web-configuration" data-settings="{&quot;webWorkerExtensionHostIframeSrc&quot;:&quot;https://ide-corp.staticblitz.com/3b0b7194bc6b567c2eaf4c96a5759098469dcf59/out/vs/workbench/services/extensions/worker/httpWebWorkerExtensionHostIframe.html&quot;,&quot;webcontainerConfig&quot;:{&quot;options&quot;:{&quot;baseUrl&quot;:&quot;https://w-corp-staticblitz.com&quot;,&quot;initOptions&quot;:{&quot;server&quot;:&quot;https://local-corp.webcontainer.io&quot;,&quot;isolationPolicy&quot;:&quot;require-corp&quot;,&quot;version&quot;:&quot;365214aa&quot;,&quot;flattenedServer&quot;:false},&quot;systemBinaries&quot;:{},&quot;git&quot;:{&quot;proxy&quot;:&quot;https://p.stackblitz.com&quot;},&quot;turboBaseUrl&quot;:&quot;https://t.staticblitz.com&quot;,&quot;registryProxy&quot;:&quot;https://nr.staticblitz.com&quot;,&quot;registryMaxConcurrency&quot;:&quot;&quot;,&quot;networking&quot;:{&quot;allowLocalhostFallback&quot;:true,&quot;promptBeforeLocalhostFallback&quot;:true,&quot;proxy&quot;:{&quot;address&quot;:&quot;https://cors-proxy-production.stackblitz.workers.dev&quot;,&quot;domains&quot;:[]}},&quot;indexes&quot;:[&quot;https://ide-corp.staticblitz.com/3b0b7194bc6b567c2eaf4c96a5759098469dcf59/indexes/code_index&quot;]},&quot;shortAppId&quot;:false},&quot;auth&quot;:{&quot;user&quot;:{&quot;avatar&quot;:&quot;https://avatars.githubusercontent.com/u/249596338&quot;,&quot;bio&quot;:null,&quot;canAddCredentials&quot;:true,&quot;canAddEmail&quot;:true,&quot;canCreateOrgs&quot;:true,&quot;canSubscribe&quot;:true,&quot;canSwitchOwner&quot;:true,&quot;createdAt&quot;:&quot;2025-12-15T15:09:06.279Z&quot;,&quot;currentBillingPeriodHistogram&quot;:[],&quot;currentBillingPeriodTotal&quot;:0,&quot;email&quot;:&quot;chubinhan365@gmail.com&quot;,&quot;emailAddresses&quot;:[{&quot;canonical&quot;:true,&quot;confirmed&quot;:true,&quot;email&quot;:&quot;chubinhan365@gmail.com&quot;,&quot;id&quot;:9668856,&quot;preferred&quot;:false}],&quot;externalAccountExists&quot;:true,&quot;externalAccounts&quot;:[{&quot;provider&quot;:&quot;github&quot;,&quot;username&quot;:&quot;chubinhan365-max&quot;,&quot;uri&quot;:&quot;https://github.com//chubinhan365-max&quot;,&quot;needsReauthorization&quot;:false}],&quot;gitProviders&quot;:[{&quot;active&quot;:true,&quot;configurePath&quot;:&quot;/github_oauth_settings&quot;,&quot;credentials&quot;:{&quot;email&quot;:&quot;chubinhan365@gmail.com&quot;,&quot;name&quot;:&quot;chubinhan365-max&quot;,&quot;providerId&quot;:&quot;249596338&quot;,&quot;token&quot;:&quot;***x97&quot;,&quot;tokenType&quot;:&quot;app&quot;,&quot;username&quot;:&quot;chubinhan365-max&quot;},&quot;global&quot;:true,&quot;id&quot;:1,&quot;name&quot;:&quot;GitHub&quot;,&quot;providerType&quot;:&quot;github&quot;,&quot;url&quot;:&quot;https://github.com/&quot;}],&quot;githubAppInstallation&quot;:{&quot;installationId&quot;:99988386,&quot;status&quot;:&quot;active&quot;},&quot;id&quot;:8484033,&quot;location&quot;:null,&quot;membershipLevel&quot;:0,&quot;name&quot;:&quot;chubinhan365-max&quot;,&quot;nextMembershipLevel&quot;:0,&quot;oauthApplications&quot;:[{&quot;allowedSites&quot;:[],&quot;clientId&quot;:&quot;wc_api_chubinhan365_max_2d6a42ea8f930192da4a78b4f45cbf73&quot;,&quot;enabled&quot;:true,&quot;name&quot;:&quot;mga365&quot;,&quot;redirectUri&quot;:null,&quot;scopes&quot;:[]}],&quot;roles&quot;:[],&quot;showRegistrationModal&quot;:false,&quot;site&quot;:&quot;&quot;,&quot;teamsPlan&quot;:false,&quot;username&quot;:&quot;chubinhan365-max&quot;,&quot;wcAPIMembership&quot;:null,&quot;wcAPIStripeAccount&quot;:null}},&quot;gitConfig&quot;:{&quot;username&quot;:&quot;chubinhan365-max&quot;,&quot;authorName&quot;:&quot;chubinhan365-max&quot;,&quot;authorEmail&quot;:&quot;chubinhan365@gmail.com&quot;,&quot;committerName&quot;:&quot;chubinhan365-max&quot;,&quot;committerEmail&quot;:&quot;chubinhan365@gmail.com&quot;,&quot;serverEndpoint&quot;:&quot;https://g.staticblitz.com&quot;,&quot;apiVersion&quot;:&quot;v6.6&quot;},&quot;productConfiguration&quot;:{&quot;commit&quot;:&quot;3b0b7194bc6b567c2eaf4c96a5759098469dcf59&quot;,&quot;webcontainer&quot;:&quot;365214aa&quot;,&quot;webviewContentExternalBaseUrlTemplate&quot;:&quot;https://ide-webview-corp.staticblitz.com/&quot;,&quot;linkProtectionTrustedDomains&quot;:[&quot;*.webcontainer.io&quot;,&quot;https://github.com&quot;,&quot;https://stackblitz.com&quot;,&quot;https://*.stackblitz.com&quot;,&quot;https://open-vsx.org&quot;],&quot;webEndpointUrlTemplate&quot;:&quot;https://ide-corp.staticblitz.com/{{commit}}&quot;},&quot;extensionLocation&quot;:&quot;https://ide-corp.staticblitz.com/3b0b7194bc6b567c2eaf4c96a5759098469dcf59/extensions&quot;,&quot;webviewEndpoint&quot;:&quot;https://ide-webview-corp.staticblitz.com/3b0b7194bc6b567c2eaf4c96a5759098469dcf59/&quot;,&quot;editorDomain&quot;:&quot;https://stackblitz.com&quot;,&quot;stackblitzFeatures&quot;:{&quot;git_index_stream&quot;:true,&quot;github_app&quot;:true,&quot;delayed_exthost&quot;:false,&quot;is_ee&quot;:false,&quot;useOpenVsix&quot;:true,&quot;orgs&quot;:true,&quot;unlimited_upload_size&quot;:false},&quot;folderUri&quot;:{&quot;scheme&quot;:&quot;vscode-remote&quot;,&quot;authority&quot;:&quot;WebContainer&quot;,&quot;path&quot;:&quot;/home/chubinhan365-max/stackblitz-starters-8izxffti&quot;}}">
+
+
+<meta id="stackblitz-repo-info" data-provider-id="1" data-external-provider-id="1119602387" data-provider="github" data-provider-type="github" data-provider-url="https://github.com/" data-provider-display-name="GitHub" data-owner="chubinhan365-max" data-repository="stackblitz-starters-8izxffti" data-views="1" data-with-environment-secrets-buckets="false" data-localhost-access-enabled="false" data-can-use-localhost-access="false" data-can-use-cors-proxy="false" />
+
+<meta id="stackblitz-user-info" data-name="chubinhan365-max" data-username="chubinhan365-max" data-avatar-url="https://avatars.githubusercontent.com/u/249596338" data-can-use-paid-features="false" />
+
+
+
+
+<script>
+(() => {
+  async function unregisterServiceWorker() {
+    if (!('serviceWorker' in navigator)) {
+      throw new Error('serviceWorker not supported');
+    }
+
+    navigator.serviceWorker.getRegistrations().then(function (registrations) {
+      for (let registration of registrations) {
+        if (registration.active.scriptURL.includes('/~/service-worker.js')) {
+          registration.unregister();
+        }
+      }
+    });
+  }
+
+  async function registerServiceWorker() {
+    if (!('serviceWorker' in navigator)) {
+      throw new Error('serviceWorker not supported');
+    }
+
+    const installed = navigator.serviceWorker.controller;
+
+    const start = Date.now();
+    await navigator.serviceWorker.register('/~/service-worker.js?3b0b7194bc6b567c2eaf4c96a5759098469dcf59');
+
+    // if the SW wasn't installed & the call to register was instant
+    // then reload the page to ensure the SW is installed
+    if (!installed && Date.now() - start < 10) {
+      location.reload();
+    }
+  }
+
+  // unregisterServiceWorker();
+  registerServiceWorker();
+
+  performance.mark('code/didStartRenderer');
+
+  const splash = document.createElement('iframe');
+  splash.src = `https://ide-corp.staticblitz.com/3b0b7194bc6b567c2eaf4c96a5759098469dcf59/splash.html`;
+  splash.id = "monaco-parts-splash";
+  splash.style = `
+    height: 100%;
+    width: 100%;
+    position: fixed;
+    z-index: 10000;
+    border: none;
+    inset: 0;
+    transition: opacity 0.8s ease;
+    pointer-events: none;
+  `
+  document.documentElement.appendChild(splash);
+
+  window.addEventListener("message", ({ data }) => {
+    if (data.type === "performance") {
+      performance.mark(data.mark, {
+        startTime: Math.max(0, data.time - performance.timing.navigationStart),
+      });
+    }
+  });
+})();
+</script>
+
+
+
+  <link rel="deferred-preload" as="style" href="https://ide-corp.staticblitz.com/3b0b7194bc6b567c2eaf4c96a5759098469dcf59/out/vs/workbench/workbench.web.main.css" crossorigin="anonymous">
+  <link rel="deferred-preload" as="font" href="https://ide-corp.staticblitz.com/3b0b7194bc6b567c2eaf4c96a5759098469dcf59/out/vs/base/browser/ui/codicons/codicon/codicon.ttf?5d4d76ab2ce5108968ad644d591a16a6" crossorigin="anonymous">
+  <link rel="deferred-preload" as="script" href="https://ide-corp.staticblitz.com/3b0b7194bc6b567c2eaf4c96a5759098469dcf59/out/vs/workbench/services/keybinding/browser/keyboardLayouts/layout.contribution.darwin.js">
+  <link rel="deferred-preload" as="fetch" href="https://ide-corp.staticblitz.com/3b0b7194bc6b567c2eaf4c96a5759098469dcf59/indexes/code_index" crossorigin="anonymous">
+
+
+  <link rel="deferred-preload" as="script" href="https://w-corp-staticblitz.com/fetch.worker.365214aa.js">
+<link rel="deferred-preload" as="fetch" href="https://w-corp-staticblitz.com/bin_index.365214aa" crossorigin="anonymous">
+
+
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-WM95FBXP');</script>
+
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" type="image/svg+xml" href="https://c.staticblitz.com/assets/favicon_sb-861fe1b85c0dc928750c62de15fed96fc75e57ee366bd937bad17a3938917b3f.svg">
+<link rel="icon" type="image/png" href="https://c.staticblitz.com/assets/favicon_sb-4f3d9011b264e56e3f61cf6612c50dd3b8fcae038843ba2d10c8d0b6194d19d6.png">
+<link rel="apple-touch-icon" type="image/png" href="https://c.staticblitz.com/assets/icons/icon-512x512-4fd226b904b09411fdeb83161b2b9f309394fea1b66817920a9ec1e71ca78ca0.png">
+
+
+  
+</head>
+
+<body aria-label="">
+
+<script type="application/json" data-redux-store="">{"auth":{"loggedIn":true,"user":{"avatar":"https://avatars.githubusercontent.com/u/249596338","bio":null,"canAddCredentials":true,"canAddEmail":true,"canCreateOrgs":true,"canSubscribe":true,"canSwitchOwner":true,"createdAt":"2025-12-15T15:09:06.279Z","currentBillingPeriodHistogram":[],"currentBillingPeriodTotal":0,"email":"chubinhan365@gmail.com","emailAddresses":[{"canonical":true,"confirmed":true,"email":"chubinhan365@gmail.com","id":9668856,"preferred":false}],"externalAccountExists":true,"externalAccounts":[{"provider":"github","username":"chubinhan365-max","uri":"https://github.com//chubinhan365-max","needsReauthorization":false}],"gitProviders":[{"active":true,"configurePath":"/github_oauth_settings","credentials":{"email":"chubinhan365@gmail.com","name":"chubinhan365-max","providerId":"249596338","token":"***x97","tokenType":"app","username":"chubinhan365-max"},"global":true,"id":1,"name":"GitHub","providerType":"github","url":"https://github.com/"}],"githubAppInstallation":{"installationId":99988386,"status":"active"},"id":8484033,"location":null,"membershipLevel":0,"name":"chubinhan365-max","nextMembershipLevel":0,"oauthApplications":[{"allowedSites":[],"clientId":"wc_api_chubinhan365_max_2d6a42ea8f930192da4a78b4f45cbf73","enabled":true,"name":"mga365","redirectUri":null,"scopes":[]}],"roles":[],"showRegistrationModal":false,"site":"","teamsPlan":false,"username":"chubinhan365-max","wcAPIMembership":null,"wcAPIStripeAccount":null},"guest":{}},"settings":{"dashboard_onboarding_completed":false,"last_viewed_post_date":"2024-05-01","default_editor":"classic","first_name":null,"last_name":null,"seen_registration_wizard":false},"features":{"local_projects":true,"sbwork":true,"orgs":true,"send_invites_to_org_members":true,"custom_orgs":true,"custom_registries":true,"user_auth_by_credentials":true,"bolt_static_hosting":true,"bolt_private_registries":true,"bolt_streaming_worker":true,"bolt_team_management":true,"bolt_claude_code":true,"bolt_provider_bedrock":true,"bolt_hosting_access_restrictions":true,"github_app":true,"registration_wizard":true,"growsurf_referrals":true},"config":{"staticAssetHost":"v-corp.staticblitz.com","chatlioId":"4a1fa067-d628-4bd7-6378-ca95c8c51d22","appsignalKey":"bb27867f-9c64-4698-b56d-a5f9c5f610d4"},"organizations":{"availableOrgs":[{"adminEmails":["chubinhan365@gmail.com"],"avatar":"https://stackblitz.com/avatars/N/324.svg","billing":null,"canManageSSO":false,"canSeeSSO":false,"canDestroy":true,"canHaveCollectionsStarters":true,"canPurchaseDomain":false,"canPurgeOldProjects":false,"canReloadBoltTokens":false,"canUsePaidFeatures":false,"deletedPaidMembersCount":0,"description":null,"gitProvider":null,"githubAppInstallation":null,"id":54859,"name":"nhadatthainguyen365","organizationSettings":{"allowInvitingNonmembers":false,"deployProvider":"user","disabledIntegrations":[],"maxVisibility":"public","memberProjectRole":"editor","projectStalenessDays":null,"purgeStaleProjects":false,"showAccountSelector":true,"showIntegrations":true},"owner":"nhadatthainguyen365","paidMembersCount":0,"provider":"custom","providerUid":"nhadatthainguyen365","reallocatableSeatsCount":0,"role":"admin","showWelcome":false,"slug":"nhadatthainguyen365","websiteUrl":null},{"adminEmails":["chubinhan40@gmail.com"],"avatar":"https://stackblitz.com/avatars/M/155.svg","billing":null,"canManageSSO":false,"canSeeSSO":false,"canDestroy":false,"canHaveCollectionsStarters":true,"canPurchaseDomain":false,"canPurgeOldProjects":false,"canReloadBoltTokens":false,"canUsePaidFeatures":false,"deletedPaidMembersCount":0,"description":null,"gitProvider":null,"githubAppInstallation":null,"id":54566,"name":"MGA365","organizationSettings":{"allowInvitingNonmembers":false,"deployProvider":"user","disabledIntegrations":[],"maxVisibility":"public","memberProjectRole":"editor","projectStalenessDays":null,"purgeStaleProjects":false,"showAccountSelector":true,"showIntegrations":true},"owner":"MGA365","paidMembersCount":0,"provider":"custom","providerUid":"MGA365","reallocatableSeatsCount":0,"role":"member","showWelcome":false,"slug":"MGA365","websiteUrl":null}],"currentOrg":{"data":null}},"workspace":{"workspace":{"kind":"USER","name":"chubinhan365-max","avatar":"https://avatars.githubusercontent.com/u/249596338","slug":"chubinhan365-max","username":"chubinhan365-max"}},"webcontainer":{"options":{"baseUrl":"https://w-corp-staticblitz.com","initOptions":{"server":"https://local-corp.webcontainer.io","isolationPolicy":"require-corp","version":"365214aa","flattenedServer":false},"systemBinaries":{"git":false},"git":{"proxy":"https://p.stackblitz.com"},"turboBaseUrl":"https://t.staticblitz.com","registryProxy":"https://nr.staticblitz.com","registryMaxConcurrency":"","networking":{"allowLocalhostFallback":true,"promptBeforeLocalhostFallback":true,"proxy":{"address":"https://cors-proxy-production.stackblitz.workers.dev","domains":[]}}},"shortAppId":false}}</script>
+
+<script src="https://ide-corp.staticblitz.com/3b0b7194bc6b567c2eaf4c96a5759098469dcf59/out/vs/loader.js" fetchpriority="high"></script>
+<script src="https://ide-corp.staticblitz.com/3b0b7194bc6b567c2eaf4c96a5759098469dcf59/out/vs/webPackagePaths.js" fetchpriority="high"></script>
+<script>
+  Object.keys(self.webPackagePaths).map(function (key, index) {
+    self.webPackagePaths[key] = `https://ide-corp.staticblitz.com/3b0b7194bc6b567c2eaf4c96a5759098469dcf59/node_modules/${key}/${self.webPackagePaths[key]}`;
+  });
+
+  // Set up nls if the user is not using the default language (English)
+  const nlsConfig = {};
+  const locale = window.localStorage.getItem('vscode.nls.locale') || navigator.language;
+  if (!locale.startsWith('en')) {
+    nlsConfig['vs/nls'] = {
+      availableLanguages: {
+        '*': locale
+      },
+      translationServiceUrl: ''
+    };
+  }
+
+  require.config({
+    baseUrl: `https://ide-corp.staticblitz.com/3b0b7194bc6b567c2eaf4c96a5759098469dcf59/out`,
+    recordStats: true,
+    trustedTypesPolicy: window.trustedTypes?.createPolicy('amdLoader', {
+      createScriptURL(value) {
+        if(value.startsWith('https://ide-corp.staticblitz.com')) {
+          return value;
+        }
+
+        throw new Error(`Invalid script url: ${value}`)
+      }
+    }),
+    paths: self.webPackagePaths,
+    ...nlsConfig
+  });
+
+  function deferredPreload() {
+    for (const preload of document.querySelectorAll('link[rel=deferred-preload]')) {
+      preload.rel = 'preload';
+    }
+  }
+</script>
+
+<script src="https://ide-corp.staticblitz.com/3b0b7194bc6b567c2eaf4c96a5759098469dcf59/preload.js" fetchpriority="high"></script>
+
+<script>performance.mark('code/willLoadWorkbenchMain')</script>
+
+  <script src="https://ide-corp.staticblitz.com/3b0b7194bc6b567c2eaf4c96a5759098469dcf59/out/vs/workbench/workbench.web.main.nls.js" fetchpriority="high"></script>
+  <script src="https://ide-corp.staticblitz.com/3b0b7194bc6b567c2eaf4c96a5759098469dcf59/out/vs/workbench/workbench.web.main.js" onload="deferredPreload()" fetchpriority="high"></script>
+
+<script src="https://w-corp-staticblitz.com/webcontainer.365214aa.js" async defer></script>
+
+      <script src="https://ide-corp.staticblitz.com/3b0b7194bc6b567c2eaf4c96a5759098469dcf59/out/vs/code/browser/workbench/workbench.js"></script>
+
+
+
+<script>
+!function(){var analytics=window.analytics=window.analytics||[];if(!analytics.initialize)if(analytics.invoked)window.console&&console.error&&console.error("Segment snippet included twice.");else{analytics.invoked=!0;analytics.methods=["trackSubmit","trackClick","trackLink","trackForm","pageview","identify","reset","group","track","ready","alias","debug","page","once","off","on"];analytics.factory=function(t){return function(){var e=Array.prototype.slice.call(arguments);e.unshift(t);analytics.push(e);return analytics}};for(var t=0;t<analytics.methods.length;t++){var e=analytics.methods[t];analytics[e]=analytics.factory(e)}analytics.load=function(t){var e=document.createElement("script");e.type="text/javascript";e.async=!0;e.src=("https:"===document.location.protocol?"https://":"http://")+"cdn.segment.com/analytics.js/v1/"+t+"/analytics.min.js";var n=document.getElementsByTagName("script")[0];n.parentNode.insertBefore(e,n)};analytics.SNIPPET_VERSION="4.0.0";analytics.load("ta1kDK49qdEDEfd8KYxI37mW0GPkLKn1");}}();
+</script>
+<script>
+if (typeof Analytics !== 'undefined') {
+  Analytics.page();
+} else if (typeof analytics !== 'undefined') {
+  analytics.page(); 
+}
+</script>
+</body>
+
+</html>
